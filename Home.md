@@ -5,3 +5,4 @@ Bienvenue sur le wiki de JST_
 
 * Documents
   * [Cahier des charges](https://github.com/ChacunGu/JST_/wiki/Cahier-des-charges)
+  * [Bugs connus et améliorations](https://github.com/ChacunGu/JST_/wiki/Bugs-connus-et-am%C3%A9liorations)
