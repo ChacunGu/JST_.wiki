@@ -1,0 +1,6 @@
+### Auto-complétion
+- Ne fonctionne que si le curseur est à la fin du chemin devant être complété
+- Les espaces sont gérés comme des &nbsp; et ne permettent donc pas l’auto-complétion
+
+### Éditeur
+- Parfois le curseur est repositionné à la bonne position en x mais sur la première ligne en y lors du focus du corps d'édition
