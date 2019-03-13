@@ -1,4 +1,5 @@
 ### Auto-complétion
+- Ne complète pas les commandes
 - Ne fonctionne que si le curseur est à la fin du chemin devant être complété
 - Les espaces sont gérés comme des \&nbsp; et ne permettent donc pas l’auto-complétion
 
